@@ -1,7 +1,8 @@
 Welcome to the Lambda_functions wiki!
 
 
-`from mailbox import Error
+`
+from mailbox import Error
 from socket import error
 import boto3
 import time, urllib
@@ -54,4 +55,5 @@ def lambda_handler(event, context):
                 print(f'File is not a pdf: {file_name}')
             
     except Exception as e:
-        print(f'Found exception: {str(e)}')`
+        print(f'Found exception: {str(e)}')
+`
