@@ -1,7 +1,7 @@
 Welcome to the Lambda_functions wiki!
 
 
-`
+```
 from mailbox import Error
 from socket import error
 import boto3
@@ -56,4 +56,4 @@ def lambda_handler(event, context):
             
     except Exception as e:
         print(f'Found exception: {str(e)}')
-`
+```
